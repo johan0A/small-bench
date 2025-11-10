@@ -1,0 +1,12 @@
+.{
+    .name = .small_bench,
+    .version = "0.0.1",
+    .minimum_zig_version = "0.15.2",
+    .paths = .{
+        "src",
+        "LICENSE",
+        "build.zig",
+        "build.zig.zon",
+    },
+    .fingerprint = 0xf536a24636fa8e3c,
+}
